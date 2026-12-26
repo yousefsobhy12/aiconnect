@@ -4,15 +4,15 @@ import type { FailureMessages } from './failureMessages.ts';
 
 export const arFailures: FailureMessages = {
   codes: {
-    plan_inactive: 'اشتراكك في TensorPass غير مفعّل. اختر اشتراكًا في {wallet} لمواصلة استخدامه.',
-    plan_budget_spent: 'استهلك اشتراكك في TensorPass ميزانية هذا الشهر. انتقل إلى اشتراك أكبر في {wallet}، أو '
+    plan_inactive: 'اشتراكك في TensorPass غير مفعّل. افتح {wallet} واختر اشتراكًا لمواصلة استخدامه.',
+    plan_budget_spent: 'استهلك اشتراكك في TensorPass ميزانية هذا الشهر. افتح {wallet} وانتقل إلى اشتراك أكبر، أو '
       + 'انتظر الشهر القادم.',
     plan_level_not_included: 'لا يشمل اشتراكك في TensorPass هذا المستوى من الذكاء. اختر مستوى آخر في {wallet}، '
       + 'أو انتقل إلى اشتراك أكبر.',
     free_used: 'لقد استخدمت الإجابات المجانية على هذا الموقع. سجّل الدخول لمواصلة السؤال.',
     free_busy: 'الإجابات المجانية متوقفة على هذا الموقع لهذا اليوم. سجّل الدخول لمواصلة السؤال.',
     free_refused: 'الإجابات المجانية غير متوفرة هنا. سجّل الدخول لمواصلة السؤال.',
-    free_week_used: 'لقد استخدمت الإجابات المجانية لهذا الأسبوع. اختر اشتراك TensorPass لمواصلة السؤال.',
+    free_week_used: 'لقد استخدمت الإجابات المجانية لهذا الأسبوع. اختر اشتراكًا في TensorPass لمواصلة السؤال.',
     account_signed_out: 'تم تسجيل خروجك من {account}. سجّل الدخول إلى {account} مرة أخرى في {wallet}، ثم حاول '
       + 'مرة أخرى.',
     account_key_invalid: 'تم رفض مفتاح API الخاص بحساب {account}. استبدله في {wallet}، ثم حاول مرة أخرى.',
